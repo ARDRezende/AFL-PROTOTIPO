@@ -1,0 +1,100 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: #09090b;
+  color: #fafafa;
+  font-size: 14px;
+}
+
+:root {
+  --bg: hsl(240, 10%, 3.9%);
+  --bg2: hsl(240, 6%, 8%);
+  --bg3: hsl(240, 5%, 12%);
+  --card: hsl(240, 6%, 10%);
+  --border: hsl(240, 4%, 18%);
+  --border2: hsl(240, 4%, 22%);
+  --fg: hsl(0, 0%, 98%);
+  --fg2: hsl(0, 0%, 70%);
+  --fg3: hsl(0, 0%, 50%);
+  --primary: hsl(239, 84%, 67%);
+  --primary-bg: hsla(239, 84%, 67%, 0.12);
+  --primary-border: hsla(239, 84%, 67%, 0.25);
+  --emerald: hsl(158, 64%, 52%);
+  --emerald-bg: hsla(158, 64%, 52%, 0.12);
+  --emerald-border: hsla(158, 64%, 52%, 0.25);
+  --yellow: hsl(45, 93%, 58%);
+  --yellow-bg: hsla(45, 93%, 58%, 0.12);
+  --red: hsl(0, 72%, 51%);
+  --red-bg: hsla(0, 72%, 51%, 0.12);
+  --blue: hsl(210, 80%, 56%);
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 3px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  color: inherit;
+  font-size: inherit;
+}
+
+input {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 0.3; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-3px); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes progress-anim {
+  from { width: 60%; }
+  to { width: 75%; }
+}
+
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fadein {
+  animation: fadein 0.35s ease forwards;
+}
